@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}
+    Services | Maison Élégance Salon
+{% endblock %}
+
+{% block style %}
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/services.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <p class="section-label">Our Services</p>
+        <h1>Refined Beauty Treatments</h1>
+        <p>Premium salon services designed with elegance, comfort, and precision.</p>
+    </div>
+</section>
+
+<section class="services-list">
+    <div class="container service-grid">
+
+        <div class="service-item">
+            <h3>Luxury Haircut</h3>
+            <p>Personalized cut, consultation, wash, styling, and finishing.</p>
+            <span>From €65</span>
+        </div>
+
+        <div class="service-item">
+            <h3>Signature Blowout</h3>
+            <p>Smooth, voluminous, and elegant styling for any occasion.</p>
+            <span>From €45</span>
+        </div>
+
+        <div class="service-item">
+            <h3>Balayage</h3>
+            <p>Soft European-inspired color blending for natural dimension.</p>
+            <span>From €140</span>
+        </div>
+
+        <div class="service-item">
+            <h3>Bridal Styling</h3>
+            <p>Luxury bridal hair and makeup for your special day.</p>
+            <span>From €180</span>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

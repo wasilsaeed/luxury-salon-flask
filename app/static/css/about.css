@@ -1,0 +1,27 @@
+.split {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.four-cards {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 1000px) {
+    .split {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .four-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 760px) {
+    .four-cards {
+        grid-template-columns: 1fr;
+    }
+}

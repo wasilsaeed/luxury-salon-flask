@@ -1,0 +1,102 @@
+/* Gallery Page */
+
+.gallery-grid {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 26px;
+}
+
+/* Gallery Card */
+
+.gallery-item {
+    background: var(--white);
+    border: 1px solid var(--beige);
+    overflow: hidden;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.06);
+    transition: 0.35s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 26px 65px rgba(0, 0, 0, 0.12);
+}
+
+/* Hide old placeholder boxes */
+
+.gallery-image.placeholder {
+    display: none;
+}
+
+/* Gallery Images */
+
+.gallery-item img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: 0.45s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Gallery Text */
+
+.gallery-item p {
+    min-height: 92px;
+    padding: 22px 24px;
+    margin-bottom: 0;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+    background: var(--white);
+}
+
+/* Better image hover behavior */
+
+.gallery-item {
+    position: relative;
+}
+
+.gallery-item img {
+    order: 1;
+}
+
+.gallery-item p {
+    order: 2;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 1200px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+    }
+
+    .gallery-item img {
+        height: 260px;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 250px;
+    }
+
+    .gallery-item p {
+        min-height: auto;
+    }
+}

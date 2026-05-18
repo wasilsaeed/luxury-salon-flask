@@ -1,0 +1,26 @@
+.form-container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.form-intro {
+    position: sticky;
+    top: 120px;
+}
+
+.form-intro h2 {
+    margin-bottom: 22px;
+}
+
+@media (max-width: 1000px) {
+    .form-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .form-intro {
+        position: static;
+    }
+}

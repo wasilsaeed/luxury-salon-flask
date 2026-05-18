@@ -1,0 +1,99 @@
+.hero {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(17, 17, 17, 0.56), rgba(17, 17, 17, 0.56)),
+        url("../images/salon-hero.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 130px 24px 90px;
+}
+
+.hero-content {
+    max-width: 790px;
+    margin-left: 7%;
+    color: var(--white);
+}
+
+.hero h1 {
+    font-size: clamp(54px, 8vw, 98px);
+    line-height: 0.95;
+    margin-bottom: 26px;
+}
+
+.hero p {
+    max-width: 620px;
+    color: #f2eee8;
+    font-size: 18px;
+}
+
+.hero-buttons {
+    margin-top: 36px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.intro-section {
+    text-align: center;
+}
+
+.intro-section h2 {
+    font-size: clamp(40px, 5vw, 66px);
+    line-height: 1.05;
+    color: var(--black);
+    margin-bottom: 22px;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.feature {
+    background: var(--white);
+    padding: 28px;
+    border: 1px solid var(--beige);
+}
+
+.feature h4 {
+    color: var(--black);
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.feature p {
+    margin-bottom: 0;
+}
+
+@media (max-width: 1000px) {
+    .split {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 760px) {
+    .hero {
+        padding-top: 165px;
+    }
+
+    .hero-content {
+        margin-left: 0;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}

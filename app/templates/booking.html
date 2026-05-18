@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+    Booking | Maison Élégance Salon
+{% endblock %}
+
+{% block style %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/booking.css')}}">
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <p class="section-label">Appointments</p>
+        <h1>Book an Appointment</h1>
+        <p>
+            Reserve your luxury salon experience at Maison Élégance.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container form-container">
+        <div class="form-intro">
+            <p class="section-label">Request a Visit</p>
+            <h2 class="section-title">Your Beauty Experience Begins Here</h2>
+            <p>
+                Complete the form below to request your appointment. Our team will review your
+                request and contact you to confirm availability, service details, and final timing.
+            </p>
+
+            <p class="note">
+                Appointment requests are not confirmed automatically. A member of our team will
+                contact you to confirm your selected date, time, and service.
+            </p>
+        </div>
+
+        <form class="luxury-form" method="POST" action="{{url_for('main.booking')}}">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" name="phone" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="service">Preferred Service</label>
+                <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option value="Luxury Haircut">Luxury Haircut</option>
+                    <option value="Signature Blowout">Signature Blowout</option>
+                    <option value="Balayage">Balayage</option>
+                    <option value="Full Highlights">Full Highlights</option>
+                    <option value="Root Touch-Up">Root Touch-Up</option>
+                    <option value="Gloss & Shine Treatment">Gloss & Shine Treatment</option>
+                    <option value="Luxury Facial">Luxury Facial</option>
+                    <option value="Brow Shaping">Brow Shaping</option>
+                    <option value="Makeup Application">Makeup Application</option>
+                    <option value="Bridal Hair Styling">Bridal Hair Styling</option>
+                    <option value="Bridal Makeup">Bridal Makeup</option>
+                    <option value="Consultation">Consultation</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="date">Preferred Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Preferred Time</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Additional Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Tell us about your preferred style, hair length, occasion, or any special request."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-btn">Request Appointment</button>
+        </form>
+    </div>
+</section>
+
+{% endblock %}

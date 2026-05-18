@@ -1,0 +1,48 @@
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 60px;
+}
+
+.contact-block {
+    margin-bottom: 28px;
+}
+
+.contact-block h4 {
+    color: var(--black);
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.contact-block p {
+    margin-bottom: 0;
+}
+
+.map-placeholder {
+    height: 320px;
+    background:
+        linear-gradient(135deg, var(--soft-beige), var(--champagne));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 36px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 34px;
+    color: var(--black);
+    border: 1px solid var(--beige);
+}
+
+@media (max-width: 1000px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 760px) {
+    .map-placeholder {
+        height: 240px;
+        font-size: 26px;
+    }
+}
+

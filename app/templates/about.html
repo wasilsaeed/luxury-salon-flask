@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}
+    About | Maison Élégance Salon
+{% endblock %}
+
+{% block style %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/about.css')}}">
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <p class="section-label">About Us</p>
+        <h1>About Maison Élégance</h1>
+        <p>
+            A luxury salon inspired by European beauty, modern elegance, and personalized care.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container split">
+        <div>
+            <p class="section-label">Our Story</p>
+            <h2 class="section-title">A Refined Beauty Destination</h2>
+        </div>
+
+        <div>
+            <p>
+                Maison Élégance Salon was founded with a simple vision: to create a beauty
+                destination where luxury, comfort, and professional care come together.
+            </p>
+            <p>
+                Inspired by the refined atmosphere of European salons, we designed Maison Élégance
+                for clients who appreciate timeless style, soft elegance, and exceptional attention
+                to detail.
+            </p>
+            <p>
+                Our approach is personal, calm, and professional. We do not believe in rushed
+                appointments. Instead, we focus on understanding each client, offering honest guidance,
+                and delivering results that feel natural, polished, and sophisticated.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section light-section">
+    <div class="container narrow center">
+        <p class="section-label">Our Mission</p>
+        <h2 class="section-title">Beauty, Confidence, and Care</h2>
+        <p>
+            Our mission is to help every client feel confident, beautiful, and cared for through
+            premium salon services and a warm, elegant experience.
+        </p>
+        <p>
+            We combine creativity, technique, and luxury service to provide beauty treatments that
+            enhance your natural features and support your personal style.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <p class="section-label center">Our Values</p>
+        <h2 class="section-title center">What We Believe In</h2>
+
+        <div class="cards four-cards">
+            <div class="card">
+                <h3>Elegance</h3>
+                <p>We believe beauty should be graceful, refined, and timeless.</p>
+            </div>
+
+            <div class="card">
+                <h3>Personal Care</h3>
+                <p>Every client receives individual attention and thoughtful recommendations.</p>
+            </div>
+
+            <div class="card">
+                <h3>Quality</h3>
+                <p>We use professional techniques and premium products for beautiful, lasting results.</p>
+            </div>
+
+            <div class="card">
+                <h3>Comfort</h3>
+                <p>Our salon environment is designed to feel peaceful, welcoming, and luxurious.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container narrow center">
+        <p class="section-label">Designed Around You</p>
+        <h2>A Salon Experience Designed Around You</h2>
+        <p>
+            Whether you are visiting for a simple refresh, a complete transformation, or a special
+            occasion, Maison Élégance offers a calm and premium experience created to make you look
+            and feel your best.
+        </p>
+        <a href="{{ url_for('main.booking') }}" class="btn btn-primary">Book Your Visit</a>
+    </div>
+</section>
+
+{% endblock %}

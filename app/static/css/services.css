@@ -1,0 +1,38 @@
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.service-item {
+    background: var(--white);
+    border: 1px solid var(--beige);
+    padding: 35px;
+    transition: 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.service-item h3 {
+    font-size: 34px;
+    color: var(--black);
+    margin-bottom: 12px;
+}
+
+.service-item p {
+    margin-bottom: 18px;
+}
+
+.service-item span {
+    color: var(--champagne-dark);
+    font-weight: 700;
+}
+
+@media (max-width: 760px) {
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,93 @@
+{% extends "base.html" %} 
+{% block title %}
+    Gallery | Maison Élégance Salon
+{% endblock %}
+
+{% block style %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/gallery.css')}}">
+{% endblock %}
+{% block content %}
+
+<section class="page-hero">
+  <div class="container">
+    <p class="section-label">Gallery</p>
+    <h1>Salon Moments</h1>
+    <p>
+      A glimpse into our salon atmosphere, beauty work, and luxury experience.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow center">
+    <p>
+      Explore the elegance of Maison Élégance through our salon interiors,
+      styling details, hair transformations, and beauty moments. Every image
+      reflects our commitment to refined beauty and premium client care.
+    </p>
+  </div>
+</section>
+
+<section class="section light-section">
+  <div class="container">
+    <p class="section-label center">Our Work</p>
+    <h2 class="section-title center">Beauty in Detail</h2>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <div class="gallery-image placeholder">Salon Interior</div>
+        
+        <p>Elegant salon interior designed for comfort and calm.</p>
+        <img
+          src="{{ url_for('static', filename='images/salon-interior.png') }}"
+          alt="Luxury salon interior"
+        />
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-image placeholder">Hair Styling</div>
+        <p>Soft waves with a polished European finish.</p>
+        <img src="{{url_for('static', filename='images/hair-styling.png')}}" alt="Hair styling"/>
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-image placeholder">Hair Color</div>
+        <p>Natural balayage with warm dimensional tones.</p>
+        <img src="{{url_for('static', filename='images/hair-color.png')}}" alt="Hair color">
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-image placeholder">Luxury Facial</div>
+        <p>Luxury facial treatment for refreshed, glowing skin.</p>
+        <img src="{{url_for('static', filename='images/luxury-facial.png')}}" alt="Luxury facial">
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-image placeholder">Bridal Look</div>
+        <p>Timeless bridal styling for a refined wedding look.</p>
+        <img src="{{url_for('static', filename='images/bridal-look.png')}}" alt="Bridal Look">
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-image placeholder">Client Moment</div>
+        <p>A calm beauty experience designed around every client.</p>
+        <img src="{{url_for('static', filename='images/client-moment.png')}}" alt="Client moments">
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-image placeholder">Gloss Finish</div>
+        <p>Glossy color finish with healthy shine and movement.</p>
+        <img src="{{url_for('static', filename='images/gloss-finish.png')}}" alt="Gloss finish">
+      </div>
+
+      <div class="gallery-item">
+        <div class="gallery-image placeholder">Salon Details</div>
+        <p>Minimal, modern, and luxurious salon details.</p>
+         <img src="{{url_for('static', filename='images/salon-interior.png')}}" alt="Salon interior">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}
